@@ -24,3 +24,24 @@ body {
   margin: 0;
   padding: 0;
 }
+
+.navegacion {
+  background-color: #7ad7f3;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 14px;
+}
+
+.navegacion__enlace {
+  color: rgb(140, 158, 40);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.resultado {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 8px;
+  display: none;
+}
